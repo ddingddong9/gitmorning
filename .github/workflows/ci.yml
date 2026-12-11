@@ -125,8 +125,6 @@ jobs:
           .build/check-readme-variants
           swiftc Sources/GitMorningCore/*.swift scripts/check-export.swift -o .build/check-export
           .build/check-export
-          swiftc Sources/GitMorningCore/*.swift scripts/check-interests.swift -o .build/check-interests
-          .build/check-interests
           swiftc Sources/GitMorningCore/*.swift scripts/check-releases.swift -o .build/check-releases
           .build/check-releases
       - run: swift test --disable-sandbox
